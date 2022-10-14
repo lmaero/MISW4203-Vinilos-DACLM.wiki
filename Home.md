@@ -8,3 +8,19 @@
 |Luis Miguel Guzman Perez|lm.guzmanp1@uniandes.edu.co|
 |Camilo Andres Gálvez Vidal|c.galvezv@uniandes.edu.co|
 |Alonso Daniel Cantu Trejo|a.cantu@uniandes.edu.co|
+
+## Acuerdos
+* El canal de comunicación del equipo será el grupo de WhatsApp previamente establecido.
+* Se debe informar con anticipación a los demás miembros en caso de tener inconvenientes para presentarse a una reunión previamente planeada.
+* En caso de tener dificultades en el desarrollo de las actividades asignadas, informar al equipo para buscar la solución entre todos o reasignar la actividad en caso de que sea necesario.
+* Asistir puntualmente a las reuniones previamente planeadas.
+* Las actividades asignadas deben ser realizadas con la mayor calidad posible, teniendo
+en cuenta las habilidades personales, siempre velando por el buen resultado del equipo.
+* El respeto debe ser pilar fundamental en la comunicación del equipo.
+
+## Metodología de trabajo
+* Se hará una reunión de planeación y seguimiento de las actividades los días lunes a las 07:00 pm hora Colombia. La duración será de máximo 1 hora. Se enviará un enlace de Zoom al menos cinco minutos antes de la reunión por medio del grupo de WhatsApp.
+* Las decisiones que afecten las actividades en equipo, deberán ser tomadas por al menos 3 de los 4 miembros en caso de ausencia de alguno de ellos.
+* Se efectuará una reunión adicional los días miércoles después de la sesión sincrónica de la tarde, con una duración máxima de 45 minutos, con el fin de solventar inquietudes o colaborar entre los miembros del equipo.
+* Se informará constantemente el avance de las actividades asignadas.
+* El trabajo se distribuirá de forma equitativa, no por número de tareas, sino por grado de dificultad de las mismas. Así mismo, se tendrán en cuenta las habilidades de cada miembro para maximizar la eficiencia del equipo.
