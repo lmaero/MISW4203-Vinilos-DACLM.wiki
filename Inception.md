@@ -37,3 +37,8 @@ GitFlow (Modificado parcialmente)
 |Informar merge de rama feature a rama develop|Desarrollador|Cuando integre cambios de una rama feature a la rama develop|Canal de comunicación (Grupo de WhatsApp)|
 |Hacer pull y rebase de HU en progreso|Desarrollador|Cada vez que un integrante del equipo informe respecto de un merge a develop|Canal de comunicación definido (Grupo de WhatsApp)|
 |Informar cambios solicitados por las partes interesadas|Representante del dueño del producto|En caso de desviación respecto de HU planteada inicialmente|Canal de comunicación definido (Grupo de WhatsApp)|
+
+## Reuniones
+
+### Semana 1
+![Reunión Lunes 10 de Octubre de 2022](https://user-images.githubusercontent.com/60992168/195748475-6d6fd284-040d-4f9a-8604-1a1a01340dd4.png)
