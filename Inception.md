@@ -1,1 +1,39 @@
-Inception
+# Backlog
+[GitHub Project - MISW4203-Vinilos-DACLM](https://github.com/users/lmaero/projects/4)
+
+# Flujo de Trabajo
+
+## Metodología
+GitFlow (Modificado parcialmente)
+
+## Repositorios
+
+|Nombre   |Ubicación (URL/Directorio)   |Propósito   |
+|---|---|---|
+|Frontend (Remoto)   |[Repositorio Frontend GitHub](https://github.com/lmaero/MISW4203-Vinilos-DACLM) |Sincronización de trabajo del equipo de desarrollo|
+|Backend (Remoto)   |[Repositorio Backend GitHub](https://github.com/TheSoftwareDesignLab/BackVynils) |Sincronización de trabajo del equipo de desarrollo|
+|Frontend (Local)   |A definir por cada desarrollador|Desarrollo local y sincronización con remoto|
+|Backend (Local)   |A definir por cada desarrollador|Desarrollo local y sincronización con remoto|
+  
+### Ramas
+  
+|Nombre Rama   |Propósito   |
+|---|---|
+|main  | Esta rama contiene el paquete de funcionalidades entregadas al cliente, ambiente de producción.|
+|release   | Rama con un paquete de funcionalidades probadas listas para ser entregadas al cliente. A usarse como paso previo a producción para realizar ajustes **menores** a la funcionalidad, pruebas o documentación de código.   |
+|develop   | Rama de integración de las funcionalidades desarrolladas por cada miembro del equipo. |
+|feature   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. Será nombrada con la nomenclatura feature/<<códigoHU>>. Ejemplo: feature/HU01|
+
+## Flujo
+
+![Adaptada. Tomada de Atlassian.com](https://user-images.githubusercontent.com/60992168/187038156-8fe9e2ed-17c7-4c2a-b288-4d6619c921cf.png)
+  
+## Acuerdos
+
+|Acción   |Quién   |Cuándo   |Dónde   |
+|---|---|---|---|
+|Informar HU a desarollar y crear la respectiva rama feature|Desarrollador|Cuando inicie el desarrollo de una HU específica|Canal de comunicación definido (Grupo de WhatsApp)|
+|Informar finalización de HU|Desarrollador|Cuando finalice el desarrollo de una HU específica|Canal de comunicación definido (Grupo de WhatsApp)|
+|Informar merge de rama feature a rama develop|Desarrollador|Cuando integre cambios de una rama feature a la rama develop|Canal de comunicación (Grupo de WhatsApp)|
+|Hacer pull y rebase de HU en progreso|Desarrollador|Cada vez que un integrante del equipo informe respecto de un merge a develop|Canal de comunicación definido (Grupo de WhatsApp)|
+|Informar cambios solicitados por las partes interesadas|Representante del dueño del producto|En caso de desviación respecto de HU planteada inicialmente|Canal de comunicación definido (Grupo de WhatsApp)|
