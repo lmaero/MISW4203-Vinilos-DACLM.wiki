@@ -1,9 +1,9 @@
 # MISW4203 - Wiki
 
 ## Conformación equipo
+[ConformaciónEquipo.pdf](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/9793119/ConformacionEquipo.pdf)
 
 ## Integrantes
-[ConformaciónEquipo.pdf](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/9793119/ConformacionEquipo.pdf)
 
 |Nombre|Correo|
 |--|--|
