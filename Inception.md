@@ -43,11 +43,11 @@ GitFlow (Modificado parcialmente)
 ### Semana 1
 ![Reunión Lunes 10 de Octubre de 2022](https://user-images.githubusercontent.com/60992168/195748475-6d6fd284-040d-4f9a-8604-1a1a01340dd4.png)
 
-## Prototipo
+## Prototipo / UI
 ### Figma
 [Figma Prototype - Vinilos](https://www.figma.com/proto/Y9mS9Nn0hWGXGZfreNeZoN/Prototype-Vinilos?node-id=2%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A2)
 
 ### Video
-[Figma Prototype - Vinilios- Video](https://user-images.githubusercontent.com/26640034/196000315-63528e97-762a-4d99-813e-d19fc3914044.mp4)
+[Figma Prototype - Vinilos - Video](https://user-images.githubusercontent.com/26640034/196000315-63528e97-762a-4d99-813e-d19fc3914044.mp4)
 
 
