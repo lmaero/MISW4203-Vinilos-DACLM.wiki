@@ -45,7 +45,8 @@ GitFlow (Modificado parcialmente)
 
 ## Prototipo / UI
 ### Figma
-[Figma Prototype - Vinilos](https://www.figma.com/proto/Y9mS9Nn0hWGXGZfreNeZoN/Prototype-Vinilos?node-id=2%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A2)
+[Figma Prototype - Vinilos - Tablero de edición](https://www.figma.com/file/Y9mS9Nn0hWGXGZfreNeZoN/Prototype-Vinilos?node-id=2%3A2)
+[Figma Prototype - Vinilos - Presentación](https://www.figma.com/proto/Y9mS9Nn0hWGXGZfreNeZoN/Prototype-Vinilos?node-id=2%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A2)
 
 ### Video
 [Figma Prototype - Vinilos - Video](https://user-images.githubusercontent.com/98992754/196044893-937d6206-3650-495d-b9ab-5cd9c4296dd6.mp4)
