@@ -48,7 +48,7 @@ GitFlow (Modificado parcialmente)
 [Figma Prototype - Vinilos](https://www.figma.com/proto/Y9mS9Nn0hWGXGZfreNeZoN/Prototype-Vinilos?node-id=2%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A2)
 
 ### Video
-[Figma Prototype - Vinilos - Video](https://user-images.githubusercontent.com/98992754/196044695-c55aade4-69d6-4848-9f01-df18c332c2bf.mp4)
+[Figma Prototype - Vinilos - Video](https://user-images.githubusercontent.com/98992754/196044893-937d6206-3650-495d-b9ab-5cd9c4296dd6.mp4)
 
 
 
