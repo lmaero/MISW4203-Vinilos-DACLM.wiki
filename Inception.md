@@ -43,10 +43,13 @@ GitFlow (Modificado parcialmente)
 ### Semana 1 - Lunes 10/10/2022
 ![Reunión Lunes 10 de Octubre de 2022](https://user-images.githubusercontent.com/60992168/195748475-6d6fd284-040d-4f9a-8604-1a1a01340dd4.png)
 
-### Semana 2 - Lunes 17/10/2022 & Domingo 23/10/2022
+### Semana 2 -
+
+- Lunes 17/10/2022 -
 
 <img width="1512" alt="Captura de Pantalla 2022-10-17 a la(s) 6 42 03 p m" src="https://user-images.githubusercontent.com/26640034/197421126-86620737-165e-4d98-abb5-0abd7e3d244e.png">
 
+- Domingo 23/10/2022 -
 <img width="1220" alt="Captura de Pantalla 2022-10-23 a la(s) 5 25 11 p m" src="https://user-images.githubusercontent.com/26640034/197421135-3c50b70a-ca7a-4eb3-9284-57d67a6ec1f1.png">
 
 
