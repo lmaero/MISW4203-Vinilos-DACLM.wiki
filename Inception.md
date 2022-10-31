@@ -71,6 +71,10 @@ GitFlow (Modificado parcialmente)
 ### Video
 [Figma Prototype - Vinilos - Video](https://user-images.githubusercontent.com/98992754/196044893-937d6206-3650-495d-b9ab-5cd9c4296dd6.mp4)
 
+## Retrospectiva Inception
+
+<img width="564" alt="Retrospectiva inception" src="https://user-images.githubusercontent.com/26640034/198923482-86dd20ac-2dbc-4c59-b9aa-8e8bd89f1248.png">
+
 
 
 
