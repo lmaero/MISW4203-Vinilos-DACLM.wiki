@@ -28,7 +28,9 @@
 
 A continuación se muestra el video de la ejecución de pruebas manuales descritas en la estrategia de pruebas, mostrando el correcto funcionamiento de la app con las Historias de Usuario implementadas:[Descargar video prueba en MotoG9 Power](https://user-images.githubusercontent.com/60992168/200191099-22e023d7-199d-4245-b919-712702e10812.mp4)
 
-A continuación se muestra el video de la ejecución de pruebas automatizadas realizado con Espresso, descritas en la estrategia de pruebas, mostrando el correcto funcionamiento de la app con las Historias de Usuario implementadas:
+A continuación se muestra el video de la ejecución de pruebas automatizadas realizado con Espresso, descritas en la estrategia de pruebas, mostrando el correcto funcionamiento de la app con las Historias de Usuario implementadas: [TestsExecution-AndroidStudio](https://user-images.githubusercontent.com/60992168/200193374-df7c12f8-33d3-4860-b76a-61f2305640a7.mp4)
+
+
 
 Las pruebas ejecutadas en la estrategia de pruebas fueron exitosas en su totalidad, por lo que no se encontraron issues en la ejecución de las Historias de Usuario HU01 y HU03, desarrolladas en el Sprint 1. 
 
