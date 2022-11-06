@@ -30,7 +30,7 @@ en cuenta las habilidades personales, siempre velando por el buen resultado del 
 
 ## Video con las instrucciones para ejecutar la aplicación en un dispositivo físico de Android con el APK
 
-[Grupo11-VinilosApp-v0.2.0.apk.zip](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/9946723/Grupo11-VinilosApp-v0.2.0.apk.zip)
+https://user-images.githubusercontent.com/60992168/200192690-f2abbbd5-83c2-4b21-a423-a50d06b7a148.mp4
 
 ## Video con las instrucciones para instalar la aplicación en un emulador de Android Studio.
 
