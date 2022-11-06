@@ -32,4 +32,9 @@ en cuenta las habilidades personales, siempre velando por el buen resultado del 
 
 [Grupo11-VinilosApp-v0.2.0.apk.zip](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/9946723/Grupo11-VinilosApp-v0.2.0.apk.zip)
 
+## Video con las instrucciones para instalar la aplicación en un emulador de Android Studio.
+
+https://user-images.githubusercontent.com/60992168/200192560-d7bcc3d7-b671-4f63-98dc-75f3a210fbd0.mp4
+
+
 
