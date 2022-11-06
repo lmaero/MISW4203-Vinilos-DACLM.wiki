@@ -2,6 +2,30 @@
 
 [Descargar video prueba en MotoG9 Power](https://user-images.githubusercontent.com/60992168/200191099-22e023d7-199d-4245-b919-712702e10812.mp4)
 
+
+## Arquitectura del sistema
+
+### Diagrama de clases
+
+<img width="1266" alt="Diagrama de clases" src="https://user-images.githubusercontent.com/26640034/200192589-9fe0f678-04e5-478e-9574-71eeb91df29e.png">
+
+### Modelo de componentes
+
+<img width="502" alt="Modelo de componentes" src="https://user-images.githubusercontent.com/26640034/200192602-8e477dba-e0de-4301-9499-a457c31df3e8.png">
+
+### Modelo de despliegue
+
+<img width="1089" alt="Modelo de despliegue" src="https://user-images.githubusercontent.com/26640034/200192626-0410f8ea-170c-4bc6-b089-ce1a2f263505.png">
+
+
+### Modelo de contexto
+
+<img width="507" alt="Modelo de contexto" src="https://user-images.githubusercontent.com/26640034/200192642-58d61137-1321-4e60-ae77-330c7ec3f338.png">
+
+
+
+## Estrategia de pruebas
+
 ## Reuniones
 
 ### Semana 3
