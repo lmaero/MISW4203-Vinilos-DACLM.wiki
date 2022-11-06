@@ -24,7 +24,7 @@
 
 ## Estrategia de pruebas
 
-### Desempeño de pruebas
+### Resultado de la estrategia de pruebas
 
 A continuación se muestra el video de la ejecución de pruebas manuales descritas en la estrategia de pruebas, mostrando el correcto funcionamiento de la app con las Historias de Usuario implementadas: [Descargar video prueba en MotoG9 Power](https://user-images.githubusercontent.com/60992168/200191099-22e023d7-199d-4245-b919-712702e10812.mp4)
 
