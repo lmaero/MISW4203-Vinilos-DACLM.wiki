@@ -60,6 +60,7 @@ Las pruebas ejecutadas en la estrategia de pruebas fueron exitosas en su totalid
 
 - Miércoles 02/11/2022 -
 
-![Reunión 2022-11-02(https://user-images.githubusercontent.com/26640034/200195029-1b6f13cb-6224-4d4d-ad25-bfd6e22fc7af.jpeg)
+![Reunión 2022-11-02](https://user-images.githubusercontent.com/26640034/200195055-69463b61-6f89-4dbb-97f1-461e492e1ad5.jpeg)
+
 
 
