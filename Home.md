@@ -28,9 +28,11 @@ en cuenta las habilidades personales, siempre velando por el buen resultado del 
 * Se informará constantemente el avance de las actividades asignadas.
 * El trabajo se distribuirá de forma equitativa, no por número de tareas, sino por grado de dificultad de las mismas. Así mismo, se tendrán en cuenta las habilidades de cada miembro para maximizar la eficiencia del equipo.
 
-## Video con las instrucciones para ejecutar la aplicación en un dispositivo físico de Android con el APK, el APK se encuentra en el siguiente vínculo [Descargar APK Grupo11-VinilosApp-v0.2.0.apk](https://github.com/lmaero/MISW4203-Vinilos-DACLM/blob/main/apk-builds/Grupo11-VinilosApp-v0.2.0.apk)
+## Video con las instrucciones para ejecutar la aplicación en un dispositivo físico de Android con el APK
 
-https://user-images.githubusercontent.com/60992168/200192690-f2abbbd5-83c2-4b21-a423-a50d06b7a148.mp4
+* El APK se encuentra en el siguiente vínculo: [Descargar APK Grupo11-VinilosApp-v0.2.0.apk](https://github.com/lmaero/MISW4203-Vinilos-DACLM/blob/main/apk-builds/Grupo11-VinilosApp-v0.2.0.apk)
+
+* Video instalación dispositivo físico: https://user-images.githubusercontent.com/60992168/200192690-f2abbbd5-83c2-4b21-a423-a50d06b7a148.mp4
 
 ## Video con las instrucciones para instalar la aplicación en un emulador de Android Studio.
 
