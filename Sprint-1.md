@@ -26,6 +26,10 @@
 
 ## Estrategia de pruebas
 
+### Desempeño de pruebas
+
+Las pruebas ejecutadas en la estrategia de pruebas fueron exitosas en su totalidad, por lo que no se encontraron issues en la ejecución de las Historias de Usuario HU01 y HU03, desarrolladas en el Sprint 1. 
+
 ## Reuniones
 
 ### Semana 3
