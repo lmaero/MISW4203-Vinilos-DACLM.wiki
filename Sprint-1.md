@@ -15,7 +15,7 @@
 
 ### Modelo de despliegue
 
-<img width="1089" alt="Modelo de despliegue" src="https://user-images.githubusercontent.com/26640034/200192626-0410f8ea-170c-4bc6-b089-ce1a2f263505.png">
+<img width="1055" alt="Diagrama de despliegue" src="https://user-images.githubusercontent.com/26640034/200192715-d69eb681-ec39-44d3-866b-b9913cae8813.png">
 
 
 ### Modelo de contexto
