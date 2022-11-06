@@ -7,7 +7,7 @@
 
 <img width="1266" alt="Diagrama de clases" src="https://user-images.githubusercontent.com/26640034/200192589-9fe0f678-04e5-478e-9574-71eeb91df29e.png">
 
-### Modelo de componentes
+### Diagrama de componentes
 
 <img width="502" alt="Modelo de componentes" src="https://user-images.githubusercontent.com/26640034/200192602-8e477dba-e0de-4301-9499-a457c31df3e8.png">
 
@@ -16,12 +16,12 @@
 <img width="721" alt="Diagrama de paquetes" src="https://user-images.githubusercontent.com/26640034/200197488-0ef8482c-37c6-4522-8bfd-59fed235d6ba.png">
 
 
-### Modelo de despliegue
+### Diagrama de despliegue
 
 <img width="1055" alt="Diagrama de despliegue" src="https://user-images.githubusercontent.com/26640034/200192715-d69eb681-ec39-44d3-866b-b9913cae8813.png">
 
 
-### Modelo de contexto
+### Diagrama de contexto
 
 <img width="507" alt="Modelo de contexto" src="https://user-images.githubusercontent.com/26640034/200192642-58d61137-1321-4e60-ae77-330c7ec3f338.png">
 
