@@ -68,7 +68,7 @@ Las pruebas ejecutadas en la estrategia de pruebas fueron exitosas en su totalid
 ![Reunión 2022-11-02](https://user-images.githubusercontent.com/26640034/200195055-69463b61-6f89-4dbb-97f1-461e492e1ad5.jpeg)
 
 
-## Retrospectiva Inception
+## Retrospectiva Sprint 1
 
 <img width="1077" alt="Retrospectiva Sprint 1" src="https://user-images.githubusercontent.com/26640034/201549972-d7e4408c-a177-41d8-9f2a-cfa198d16a51.png">
 
