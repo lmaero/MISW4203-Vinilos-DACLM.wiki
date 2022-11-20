@@ -121,6 +121,23 @@ https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-
 #### Energy
 ![profiler-without-micro-optimizations-ENERGY](https://user-images.githubusercontent.com/60992168/202915685-e0543cb2-d675-4e6b-9274-2887928e2c74.png)
 
+#### CPU (Dispositivo físico Motorola G9 Power)
+![20221120_CPU_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929882-0783e0a2-ae04-4662-b150-ae113daaf6a0.png)
+
+#### RAM (Dispositivo físico Motorola G9 Power)
+![20221120_RAM_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929894-4defa2db-f6b7-4ea0-b8fb-4b966bd323ef.png)
+
+#### Energy (Dispositivo físico Motorola G9 Power)
+![20221120_Energy_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929908-fe252c50-3b15-4c75-849a-e44345d39b22.png)
+
+#### CPU (Dispositivo físico Samsung Galaxy Note 10)
+![20221120_CPU_Samsung_Pre](https://user-images.githubusercontent.com/98667174/202929940-4e4cdae6-79f4-4331-9ec5-5d93fc0590e1.png)
+
+#### RAM (Dispositivo físico Samsung Galaxy Note 10)
+![20221120_RAM_Samgung_Pre](https://user-images.githubusercontent.com/98667174/202929957-8d74b6cf-d4d8-41eb-95d9-3ca58d7040e6.png)
+
+#### Energy (Dispositivo físico Samsung Galaxy Note 10)
+![20221120_Energy_Samgung_Pre](https://user-images.githubusercontent.com/98667174/202929969-8c847d50-2067-4366-88e4-c4f9a5082c61.png)
 
 ### After Micro-optimizations
 #### Video - Overview
