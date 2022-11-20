@@ -101,7 +101,7 @@ Una vez ejecutadas las micro-optimizaciones detectadas por el LINT de Android St
 
 Como se evidencia en la tabla comparativa, el mayor beneficio de las micro-optimizaciones es la disminución de la carga de trabajo del CPU, lo que podría derivar en un menor consumo de energía, sin embargo, no es fácilmente apreciable en los análisis realizados.
 
-En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 4.3%.
+En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 4.3%. Adicionalmente para evitar Application Not Responding (ANR) errors, usamos corutinas en las llamadas a la API REST. Para optimización de uso de memoria se refactorizaron los ciclos encargados de iterar sobre el objeto respuesta de la API, optimizando la variable iteradora, creando una sola instancia del objeto y alterando su valor en cada iteración.
 
 ### Before Micro-optimizations
 #### Video - Overview
