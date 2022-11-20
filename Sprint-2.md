@@ -103,7 +103,7 @@ Como se evidencia en la tabla comparativa, el mayor beneficio de las micro-optim
 
 En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 4.3%. Adicionalmente para evitar Application Not Responding (ANR) errors, usamos corutinas en las llamadas a la API REST. Para optimización de uso de memoria se refactorizaron los ciclos encargados de iterar sobre el objeto respuesta de la API, optimizando la variable iteradora, creando una sola instancia del objeto y alterando su valor en cada iteración.
 
-En las gráficas comparativas también se puede apreciar que **después de haber utilizado las corutinas para mejorar el performance** en el dispositivo (como principal objetivo es eliminar los posibles ANR), el **número de hilos incremento de 51 a 56 en el dispositivo Motororola G9** Power y de igual forma en el dispositivo **Samgung Galaxy Note 10 pasando de 64 hilos a 71 hilos**, y en relación con el dispositivo Samnsung SM-A305G, el **número de hilos incremento de 57 a 62**, mejorando de esta forma el performance en el CPU de los dispositivos.
+En las gráficas comparativas también se puede apreciar que **después de haber utilizado las corutinas para mejorar el performance** en el dispositivo (como principal objetivo es eliminar los posibles ANR), el **número de hilos incremento de 51 a 56 en el dispositivo Motororola G9 Power** y de igual forma en el dispositivo **Samgung Galaxy Note 10 pasando de 64 hilos a 71 hilos**, y en relación con el dispositivo **Samnsung SM-A305G, el número de hilos incremento de 57 a 62**, mejorando de esta forma el performance en el CPU de los dispositivos.
 
 ### Before Micro-optimizations
 #### Video - Overview
