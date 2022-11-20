@@ -14,6 +14,20 @@
 ![Screenshot from 2022-11-16 19-08-05](https://user-images.githubusercontent.com/60992168/202829051-c267acc5-28eb-45c4-b520-10656adab433.png)
 
 
+## Profiler
+
+### Before Micro-optimizations
+#### Video
+
+https://user-images.githubusercontent.com/60992168/202914622-5898459d-45a1-4244-b9ff-3aeb310deb12.mp4
+
+
+### After Micro-optimizations
+#### Video
+
+https://user-images.githubusercontent.com/60992168/202914633-1717102e-62dd-497f-87a2-f0e7d53fe760.mp4
+
+
 ## Tests
 
 ### Firebase TestLab
