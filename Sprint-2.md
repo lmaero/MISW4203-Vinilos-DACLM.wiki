@@ -34,6 +34,59 @@
 ### Diagrama de contexto
 ![ContextDiagram](https://user-images.githubusercontent.com/60992168/202925765-c490cd77-8153-48fa-b904-415aea825381.jpg)
 
+
+## Micro-optimizations
+A total of 44 warnings, 29 weak warnings, 10 infos, and 2 typos were fixed, a step-by-step of the micro-optimizations can be found in this section.
+
+### General overview
+#### LINT before Micro-optimizations
+![Screenshot from 2022-11-20 16-23-52](https://user-images.githubusercontent.com/60992168/202927199-d7bc32cd-ecda-4704-bf5f-116dd3717000.png)
+
+#### LINT after Micro-optimizations
+![Screenshot from 2022-11-20 16-29-03](https://user-images.githubusercontent.com/60992168/202927256-9aefd4df-086d-44d7-9451-f13ab9e3f3b5.png)
+
+### Micro-optimizations detail
+
+#### Update Gradle outdated dependencies
+![Screenshot from 2022-11-20 16-34-30](https://user-images.githubusercontent.com/60992168/202927345-e0378816-b323-4392-840c-0f1709bd7d02.png)
+
+#### Extract hardcoded strings
+![Screenshot from 2022-11-20 16-35-22](https://user-images.githubusercontent.com/60992168/202927374-87873aeb-6d55-4034-b2ba-450c2d2ebca3.png)
+![Screenshot from 2022-11-20 16-36-12](https://user-images.githubusercontent.com/60992168/202927403-2b1efb16-20f0-42bc-904c-645aeaae3189.png)
+![Screenshot from 2022-11-20 16-36-03](https://user-images.githubusercontent.com/60992168/202927407-2c3e88c3-0c54-4758-b689-55644a7e4ae6.png)
+![Screenshot from 2022-11-20 16-35-59](https://user-images.githubusercontent.com/60992168/202927409-5e9a484d-b0ca-4fe4-8dee-d399cc7eaba8.png)
+![Screenshot from 2022-11-20 16-35-55](https://user-images.githubusercontent.com/60992168/202927411-4539cbd6-edb8-49ab-a763-222c74071331.png)
+
+#### Remove unused resources
+![Screenshot from 2022-11-20 16-37-12](https://user-images.githubusercontent.com/60992168/202927446-29991f97-95d1-4a37-82cc-ca4fdf55f093.png)
+![Screenshot from 2022-11-20 16-37-10](https://user-images.githubusercontent.com/60992168/202927448-cfa842ae-03e5-48cf-9d01-118e86025e2a.png)
+![Screenshot from 2022-11-20 16-37-08](https://user-images.githubusercontent.com/60992168/202927449-352296bb-1932-4ea1-a745-a6a4beb482b8.png)
+![Screenshot from 2022-11-20 16-37-05](https://user-images.githubusercontent.com/60992168/202927450-d04838d9-5d6e-48e2-b1cb-bad9c6cc8930.png)
+![Screenshot from 2022-11-20 16-37-02](https://user-images.githubusercontent.com/60992168/202927451-8d52117c-fc5d-468e-9065-02ae396ca89c.png)
+
+#### Remove unused explicit types
+![Screenshot from 2022-11-20 16-44-45](https://user-images.githubusercontent.com/60992168/202927793-83ad37b6-8cba-42e6-aff3-75da93da2320.png)
+![Screenshot from 2022-11-20 16-44-53](https://user-images.githubusercontent.com/60992168/202927809-78484f65-4ffa-44ea-94fe-36eaea46062a.png)
+
+#### Make private internal class variables
+![Screenshot from 2022-11-20 16-46-08](https://user-images.githubusercontent.com/60992168/202927845-86e03837-6fdb-452f-8eb2-66d4399dbe3c.png)
+
+#### Remove redundant semicolons
+![Screenshot from 2022-11-20 16-46-57](https://user-images.githubusercontent.com/60992168/202927872-aa16350a-7c42-4a47-b203-003cef6e0c62.png)
+
+#### Avoid get method usage, replaced by iterators
+![Screenshot from 2022-11-20 16-47-33](https://user-images.githubusercontent.com/60992168/202927903-471e5629-c5d4-4fcc-8a8f-d355e596d9f8.png)
+
+#### Remove unneeded methods
+![Screenshot from 2022-11-20 16-48-14](https://user-images.githubusercontent.com/60992168/202927954-b136ea44-08d2-4933-82ca-02d3fc3c8e39.png)
+
+#### Modify network processing loops, avoiding creation of temporal objects
+![Screenshot from 2022-11-20 16-49-14](https://user-images.githubusercontent.com/60992168/202928005-8fa5bc96-d507-435c-b980-21b0ddc92e89.png)
+
+#### Remove notifyDataSetChanged() unneeded method
+![Screenshot from 2022-11-20 16-50-26](https://user-images.githubusercontent.com/60992168/202928066-0be64ff1-db54-4e26-b2ba-b191db78b5d2.png)
+![Screenshot from 2022-11-20 16-51-20](https://user-images.githubusercontent.com/60992168/202928093-2e530c49-1518-4d60-a804-3411879c324d.png)
+
 ## Profiler
 
 ### Before Micro-optimizations
