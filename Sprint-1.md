@@ -73,3 +73,21 @@ Las pruebas ejecutadas en la estrategia de pruebas fueron exitosas en su totalid
 <img width="1077" alt="Retrospectiva Sprint 1" src="https://user-images.githubusercontent.com/26640034/201549972-d7e4408c-a177-41d8-9f2a-cfa198d16a51.png">
 
 
+
+## Estimación de HU's y velocidad de iteración 
+
+Según lo consensuado en la reunión para la estimación de las historias de usuario asociadas al sprint 1, llegamos a la siguiente asignación de puntos de historia (Cabe destacar que para la estimación y asignación de puntos, utilizamos la sucesión de Fibonacci).
+
+* HU01 - Consultar catálogo de álbumes 5 Puntos
+* HU03 - Consultar el listado de artistas 5 Puntos
+
+A continuación se presenta la gráfica de velocidad de estimación de las HU correspondientes a la iteración 1, donde se contraste la ejecución estimada y la ejecución real en el transcurso de las dos semanas:
+
+<img width="251" alt="Tabla real y estimado" src="https://user-images.githubusercontent.com/26640034/202931089-99585ae7-1f4f-4607-8650-64c9bf064343.png">
+
+<img width="363" alt="Burndown chart" src="https://user-images.githubusercontent.com/26640034/202931095-43c17b8b-a6e7-48df-b66c-1802e3fcb140.png">
+
+
+
+
+
