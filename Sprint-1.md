@@ -90,7 +90,7 @@ A continuación se presenta la gráfica de velocidad de estimación de las HU co
 
 <img width="363" alt="Burndown chart" src="https://user-images.githubusercontent.com/26640034/202931095-43c17b8b-a6e7-48df-b66c-1802e3fcb140.png">
 
-Se concluye que los tiempos estimados fueron certeros, 
+Se concluye que los tiempos estimados fueron certeros y acordes con los trabajado. Es importante mencionar que según lo mostrado en la retrospectivas, algunas actividades se dejaron para último momento, se terminaron las HU en los tiempos establecidos. En el burndown chart se muestra mejor la distribución real del tiempo de ejecución para cada día versus lo estimado. Los primeros días de la iteración se trabajo muy poco, y a partir de la segunda semana se incrementó el trabajo para poder lograr con los objetivos. 
 
 
 
