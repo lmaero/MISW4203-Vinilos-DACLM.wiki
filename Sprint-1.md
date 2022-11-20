@@ -81,11 +81,16 @@ Según lo consensuado en la reunión para la estimación de las historias de usu
 * HU01 - Consultar catálogo de álbumes 5 Puntos
 * HU03 - Consultar el listado de artistas 5 Puntos
 
+En el siguiente archivo se encuentra el cálculo de la velocidad de equipo para esta iteración: [Velocidad equipo iteración 1.xlsx](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10050909/Velocidad.equipo.iteracion.1.xlsx)
+
+
 A continuación se presenta la gráfica de velocidad de estimación de las HU correspondientes a la iteración 1, donde se contraste la ejecución estimada y la ejecución real en el transcurso de las dos semanas:
 
 <img width="251" alt="Tabla real y estimado" src="https://user-images.githubusercontent.com/26640034/202931089-99585ae7-1f4f-4607-8650-64c9bf064343.png">
 
 <img width="363" alt="Burndown chart" src="https://user-images.githubusercontent.com/26640034/202931095-43c17b8b-a6e7-48df-b66c-1802e3fcb140.png">
+
+Se concluye que los tiempos estimados fueron certeros, 
 
 
 
