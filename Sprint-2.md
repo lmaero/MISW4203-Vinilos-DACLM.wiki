@@ -13,6 +13,26 @@
 - Miércoles 16/11/2022
 ![Screenshot from 2022-11-16 19-08-05](https://user-images.githubusercontent.com/60992168/202829051-c267acc5-28eb-45c4-b520-10656adab433.png)
 
+- Domingo 20/11/2022
+![Screenshot from 2022-11-20 12-41-51](https://user-images.githubusercontent.com/60992168/202925801-6235306a-ffc1-4cd8-bf68-0f196f101ef0.png)
+
+
+## Arquitectura del sistema
+
+### Diagrama de clases
+![ClassDiagram](https://user-images.githubusercontent.com/60992168/202925734-61d8e5f4-5a10-4352-bc06-8297e5ba4331.jpg)
+
+### Diagrama de componentes
+![ComponentsDiagram](https://user-images.githubusercontent.com/60992168/202925742-25798479-10c2-435c-b702-05bef5c4ea8d.jpg)
+
+### Diagrama de paquetes
+![PackagesDiagram](https://user-images.githubusercontent.com/60992168/202925746-b1413482-193c-43b9-9232-d280489cfa03.jpg)
+
+### Diagrama de despliegue
+![DeploymentDiagram](https://user-images.githubusercontent.com/60992168/202925760-a7ada468-b2bd-428c-8bf0-8d0cf943002c.jpg)
+
+### Diagrama de contexto
+![ContextDiagram](https://user-images.githubusercontent.com/60992168/202925765-c490cd77-8153-48fa-b904-415aea825381.jpg)
 
 ## Profiler
 
@@ -21,17 +41,17 @@
 
 https://user-images.githubusercontent.com/60992168/202914622-5898459d-45a1-4244-b9ff-3aeb310deb12.mp4
 
-### Video - Details
+#### Video - Details
 
 https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-a29f-bec0eb6ce154.mp4
 
-### CPU
+#### CPU
 ![profiler-without-micro-optimizations-detail-CPU](https://user-images.githubusercontent.com/60992168/202915669-0b076972-5205-4fd0-b950-d6a69fcc5be1.png)
 
-### RAM
+#### RAM
 ![profiler-without-micro-optimizations-RAM](https://user-images.githubusercontent.com/60992168/202915674-ece836aa-5a92-4e2e-b47b-d574804bda90.png)
 
-### Energy
+#### Energy
 ![profiler-without-micro-optimizations-ENERGY](https://user-images.githubusercontent.com/60992168/202915685-e0543cb2-d675-4e6b-9274-2887928e2c74.png)
 
 
@@ -40,17 +60,17 @@ https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-
 
 https://user-images.githubusercontent.com/60992168/202914633-1717102e-62dd-497f-87a2-f0e7d53fe760.mp4
 
-### Video - Details
+#### Video - Details
 
 https://user-images.githubusercontent.com/60992168/202915703-be2c23e7-db33-4f5d-a55e-13e02420ad0a.mp4
 
-### CPU
+#### CPU
 ![profiler-with-micro-optimizations-detail-CPU](https://user-images.githubusercontent.com/60992168/202915722-5620f38d-7f7b-4bf4-bd50-e6cb36f2fd2c.png)
 
-### RAM
+#### RAM
 ![profiler-with-micro-optimizations-RAM](https://user-images.githubusercontent.com/60992168/202915736-eab13f3b-da60-4003-982a-a896b14f78c7.png)
 
-### ENERGY
+#### ENERGY
 ![profiler-with-micro-optimizations-ENERGY.png](https://user-images.githubusercontent.com/60992168/202915743-7853f771-2d8f-4e91-a015-41e2098ad868.png)
 
 
