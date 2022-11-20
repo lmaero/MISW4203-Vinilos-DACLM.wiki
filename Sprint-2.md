@@ -34,6 +34,12 @@
 ### Diagrama de contexto
 ![ContextDiagram](https://user-images.githubusercontent.com/60992168/202925765-c490cd77-8153-48fa-b904-415aea825381.jpg)
 
+## Estrategia de pruebas
+
+Se adjunta documento en PDF de la estrategia de pruebas:
+
+[EstrategiaPruebas S2.pdf](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10051051/EstrategiaPruebas.S2.pdf)
+
 
 ## Micro-optimizations
 A total of 44 warnings, 29 weak warnings, 10 infos, and 2 typos were fixed, a step-by-step of the micro-optimizations can be found in this section.
