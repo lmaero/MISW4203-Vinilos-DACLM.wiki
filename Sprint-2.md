@@ -17,15 +17,41 @@
 ## Profiler
 
 ### Before Micro-optimizations
-#### Video
+#### Video - Overview
 
 https://user-images.githubusercontent.com/60992168/202914622-5898459d-45a1-4244-b9ff-3aeb310deb12.mp4
 
+### Video - Details
+
+https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-a29f-bec0eb6ce154.mp4
+
+### CPU
+![profiler-without-micro-optimizations-detail-CPU](https://user-images.githubusercontent.com/60992168/202915669-0b076972-5205-4fd0-b950-d6a69fcc5be1.png)
+
+### RAM
+![profiler-without-micro-optimizations-RAM](https://user-images.githubusercontent.com/60992168/202915674-ece836aa-5a92-4e2e-b47b-d574804bda90.png)
+
+### Energy
+![profiler-without-micro-optimizations-ENERGY](https://user-images.githubusercontent.com/60992168/202915685-e0543cb2-d675-4e6b-9274-2887928e2c74.png)
+
 
 ### After Micro-optimizations
-#### Video
+#### Video - Overview
 
 https://user-images.githubusercontent.com/60992168/202914633-1717102e-62dd-497f-87a2-f0e7d53fe760.mp4
+
+### Video - Details
+
+https://user-images.githubusercontent.com/60992168/202915703-be2c23e7-db33-4f5d-a55e-13e02420ad0a.mp4
+
+### CPU
+![profiler-with-micro-optimizations-detail-CPU](https://user-images.githubusercontent.com/60992168/202915722-5620f38d-7f7b-4bf4-bd50-e6cb36f2fd2c.png)
+
+### RAM
+![profiler-with-micro-optimizations-RAM](https://user-images.githubusercontent.com/60992168/202915736-eab13f3b-da60-4003-982a-a896b14f78c7.png)
+
+### ENERGY
+![profiler-with-micro-optimizations-ENERGY.png](https://user-images.githubusercontent.com/60992168/202915743-7853f771-2d8f-4e91-a015-41e2098ad868.png)
 
 
 ## Tests
