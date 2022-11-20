@@ -83,6 +83,7 @@ Según lo consensuado en la reunión para la estimación de las historias de usu
 
 En el siguiente archivo se encuentra el cálculo de la velocidad de equipo para esta iteración: [Velocidad equipo iteración 1.xlsx](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10050909/Velocidad.equipo.iteracion.1.xlsx)
 
+### Reflexión de la velocidad
 
 A continuación se presenta la gráfica de velocidad de estimación de las HU correspondientes a la iteración 1, donde se contraste la ejecución estimada y la ejecución real en el transcurso de las dos semanas:
 
