@@ -45,6 +45,11 @@ A total of 44 warnings, 29 weak warnings, 10 infos, and 2 typos were fixed, a st
 #### LINT after Micro-optimizations
 ![Screenshot from 2022-11-20 16-29-03](https://user-images.githubusercontent.com/60992168/202927256-9aefd4df-086d-44d7-9451-f13ab9e3f3b5.png)
 
+En relación con la optimización faltante que arrojó la Inspección de código de Android Studio, y que esta relacionada con mejorar la performance de la aplicación realizando mejoras en el código, se trató de solucionar dicha advertencia, implementando un tema base para la aplicación, pero los componentes **Material Card View** tomaron el color de dicho tema, aún así cambiando las propiedad _app:cardBackgroundColor_, que según documentación, es el parámetro que edita el color de un componente Material Card View en particular.
+Esto se puede demostrar en la siguiente imagen:
+![Screenshot 2022-11-20 at 20 33 29](https://user-images.githubusercontent.com/98992754/202933257-f0ba2c63-5d74-4fef-971c-417d10b1a4f5.png)
+
+
 ### Micro-optimizations detail
 
 #### Update Gradle outdated dependencies
