@@ -175,7 +175,14 @@ https://user-images.githubusercontent.com/60992168/202915703-be2c23e7-db33-4f5d-
 #### Energy (Dispositivo físico Samsung Galaxy Note 10)
 ![20221120_Energy_Samgung_After](https://user-images.githubusercontent.com/98667174/202930206-75714e99-cf4a-490b-a61d-8620c4eba289.png)
 
+#### CPU (Dispositivo físico Samsung SM-A305G)
+![Screenshot 2022-11-20 at 19 48 57](https://user-images.githubusercontent.com/98992754/202930824-e06494f1-1761-45ba-bf15-5e28f4706e7f.png)
 
+#### RAM (Dispositivo físico Samsung SM-A305G)
+![Screenshot 2022-11-20 at 19 49 15](https://user-images.githubusercontent.com/98992754/202930833-eaf3ab02-8408-48cb-a959-bcd3cfe301ed.png)
+
+#### Energy (Dispositivo físico Samsung SM-A305G)
+![Screenshot 2022-11-20 at 19 49 35](https://user-images.githubusercontent.com/98992754/202930841-194093d3-7fbc-4b9d-9f90-a9d8a73b6c16.png)
 
 ## Tests
 
