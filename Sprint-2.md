@@ -103,7 +103,7 @@ Como se evidencia en la tabla comparativa, el mayor beneficio de las micro-optim
 
 En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 4.3%. Adicionalmente para evitar Application Not Responding (ANR) errors, usamos corutinas en las llamadas a la API REST. Para optimización de uso de memoria se refactorizaron los ciclos encargados de iterar sobre el objeto respuesta de la API, optimizando la variable iteradora, creando una sola instancia del objeto y alterando su valor en cada iteración.
 
-En las gráficas comparativas también se puede apreciar que **después de haber utilizado las corutinas para mejorar el performance** en el dispositivo (como principal objetivo es eliminar los posibles ANR), el **número de hilos incremento de 51 a 56 en el dispositivo Motororola G9** Power y de igual forma en el dispositivo **Samgung Galaxy Note 10 pasando de 64 hilos a 71 hilos**, mejorando de esta forma el performance en el CPU de los dispositivos.
+En las gráficas comparativas también se puede apreciar que **después de haber utilizado las corutinas para mejorar el performance** en el dispositivo (como principal objetivo es eliminar los posibles ANR), el **número de hilos incremento de 51 a 56 en el dispositivo Motororola G9** Power y de igual forma en el dispositivo **Samgung Galaxy Note 10 pasando de 64 hilos a 71 hilos**, y en relación con el dispositivo Samnsung SM-A305G, el **número de hilos incremento de 57 a 62**, mejorando de esta forma el performance en el CPU de los dispositivos.
 
 ### Before Micro-optimizations
 #### Video - Overview
@@ -140,6 +140,15 @@ https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-
 
 #### Energy (Dispositivo físico Samsung Galaxy Note 10)
 ![20221120_Energy_Samgung_Pre](https://user-images.githubusercontent.com/98667174/202929969-8c847d50-2067-4366-88e4-c4f9a5082c61.png)
+
+#### CPU (Dispositivo físico Samsung SM-A305G)
+![Screenshot 2022-11-20 at 20 13 50](https://user-images.githubusercontent.com/98992754/202931799-031d77d3-4087-4581-b714-5ddff3459d7e.png)
+
+#### RAM (Dispositivo físico Samsung SM-A305G)
+![Screenshot 2022-11-20 at 20 14 18](https://user-images.githubusercontent.com/98992754/202931803-1d3ae7c7-2a0f-40af-82e0-91fc2cbae039.png)
+
+#### Energy (Dispositivo físico Samsung SM-A305G)
+![Screenshot 2022-11-20 at 20 14 41](https://user-images.githubusercontent.com/98992754/202931806-fa4783fa-f781-4cd2-8126-88b6b67d0be6.png)
 
 ### After Micro-optimizations
 #### Video - Overview
