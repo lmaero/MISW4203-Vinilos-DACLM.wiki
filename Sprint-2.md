@@ -89,6 +89,20 @@ A total of 44 warnings, 29 weak warnings, 10 infos, and 2 typos were fixed, a st
 
 ## Profiler
 
+### Análisis de desempeño
+Una vez ejecutadas las micro-optimizaciones detectadas por el LINT de Android Studio, y realizada la optimización de los ciclos de obtención de información desde la API, fue posible evidenciar la siguiente comparativa de uso de recursos:
+
+|Recurso|Antes|Después|
+|--|--|--|
+|CPU (pico máximo)|64%|46%|
+|Número de hilos|47|50|
+|RAM|114.5 MB|119.5 MB|
+|Energía|Estable|Estable|
+
+Como se evidencia en la tabla comparativa, el mayor beneficio de las micro-optimizaciones es la disminución de la carga de trabajo del CPU, lo que podría derivar en un menor consumo de energía, sin embargo, no es fácilmente apreciable en los análisis realizados.
+
+En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 4.3%.
+
 ### Before Micro-optimizations
 #### Video - Overview
 
