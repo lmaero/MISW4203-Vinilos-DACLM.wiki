@@ -38,7 +38,7 @@
 
 Se adjunta documento en PDF de la estrategia de pruebas:
 
-[EstrategiaPruebas S2.pdf](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10051051/EstrategiaPruebas.S2.pdf)
+[Estrategia de pruebas Sprint 2.pdf](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10051067/Estrategia.de.pruebas.Sprint.2.pdf)
 
 
 ## Micro-optimizations
