@@ -244,3 +244,12 @@ https://user-images.githubusercontent.com/60992168/202913314-b8d043c7-1e0d-44d4-
 
 ### Estimación de HU's y velocidad de iteración
 
+Con base en las reuniones de equipo para la estimación de las historias de usuario asociadas al sprint 2, llegamos a la siguiente asignación de puntos de historia (Cabe destacar que para la estimación y asignación de puntos, utilizamos la sucesión de Fibonacci).
+
+HU02 - Consultar la información detallada de un álbum           8 Puntos
+HU04 - Consultar la información detallada de un artista         8 Puntos
+HU05 - Consultar el listado de coleccionistas                   5 Puntos
+HU06 - Consultar la información detallada de un coleccionista   8 Puntos
+
+En el siguiente archivo se encuentra el cálculo de la velocidad de equipo para esta iteración: 
+[Velocidad.equipo.iteracion.2.xlsx](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10100103/Velocidad.equipo.iteracion.2.xlsx)
