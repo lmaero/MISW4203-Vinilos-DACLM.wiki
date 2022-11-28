@@ -237,3 +237,10 @@ https://user-images.githubusercontent.com/60992168/202913314-b8d043c7-1e0d-44d4-
 ![tab-accesibility-1](https://user-images.githubusercontent.com/60992168/202913426-f817c4c1-127e-44b2-a963-b9e32d32c359.png)
 ![tab-accesibility-2](https://user-images.githubusercontent.com/60992168/202913430-08088828-b7d1-44d1-a6f1-1c022061b02b.png)
 ![tab-accesibility-3](https://user-images.githubusercontent.com/60992168/202913435-b649ceb4-baeb-44ca-8b15-6abb5ca8f1cc.png)
+
+### Retrospectiva Sprint 2
+
+![Screen Shot 2022-11-27 at 20 52 34](https://user-images.githubusercontent.com/98667174/204181366-69401190-1782-4a3e-9357-44be2804ae86.png)
+
+### Estimación de HU's y velocidad de iteración
+
