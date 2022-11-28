@@ -253,3 +253,13 @@ Con base en las reuniones de equipo para la estimación de las historias de usua
 
 En el siguiente archivo se encuentra el cálculo de la velocidad de equipo para esta iteración: 
 [Velocidad.equipo.iteracion.2.xlsx](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10100103/Velocidad.equipo.iteracion.2.xlsx)
+
+### Reflexión de la velocidad
+
+A continuación se presenta la gráfica de velocidad de estimación de las HU correspondientes a la iteración 2, donde se contraste la ejecución estimada y la ejecución real en el transcurso de las dos semanas:
+
+![Screen Shot 2022-11-27 at 21 17 47](https://user-images.githubusercontent.com/98667174/204183938-580aab74-61aa-4468-b04a-5dc4da4943d2.png)
+![Screen Shot 2022-11-27 at 21 17 53](https://user-images.githubusercontent.com/98667174/204183952-0e11a4eb-5f8d-4c32-aec1-f35a367735f5.png)
+
+Por último, se puede apreciar en la tabla de datos que los tiempos estimados fueron certeros y acordes con los trabajado. Es importante mencionar que según lo mostrado en la retrospectivas, algunas actividades se finalizaron en el último lapso de la iteración, pero se terminaron las HU en los tiempos establecidos. En el burndown chart se muestra la distribución real del tiempo de ejecución para cada día versus lo estimado. 
+
