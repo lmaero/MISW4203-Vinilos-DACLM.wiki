@@ -7,9 +7,8 @@ Sprint 3
 - Lunes 21/11/2022
 ![Screenshot from 2022-11-13 18-04-00](https://user-images.githubusercontent.com/60992168/201549549-d7b0edc0-3539-4c0c-a029-725b89e2e2a7.png)
 
-- Jueves 24/11/2022
-![Screenshot from 2022-11-13 18-10-38](https://user-images.githubusercontent.com/60992168/201549553-0938c166-a4ff-48bf-8449-08bf63f66869.png)
-
+- Viernes 25/11/2022
+![Screenshot from 2022-11-25 19-17-40](https://user-images.githubusercontent.com/60992168/204193223-fc852043-b271-4d64-aad6-6d03c36aaf79.png)
 
 ## Arquitectura del sistema
 
