@@ -289,4 +289,7 @@ https://user-images.githubusercontent.com/60992168/205209733-2fa6ca42-4004-4b85-
 
 https://user-images.githubusercontent.com/60992168/205209372-ab2715e8-a0fd-48d0-a4b0-490bfa55f338.mp4
 
+### Android Studio Lint
+No fueron evidenciados nuevos problemas de accesibilidad, estos se habían corregido producto de las micro-optimizaciones ejecutadas en el Sprint 2. Se adjunta evidencia.
 
+![image](https://user-images.githubusercontent.com/60992168/205210218-1b44a7cf-425b-4af1-93b2-438532ae6b6d.png)
