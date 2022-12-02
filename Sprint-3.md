@@ -276,3 +276,17 @@ https://user-images.githubusercontent.com/60992168/205202410-b65d908d-c13b-4652-
 2. Después
 
 https://user-images.githubusercontent.com/60992168/205202417-e952c466-86da-482f-8521-77b78d9a861f.mp4
+
+
+### Navegación Talkback
+Se hizo la activación de la herramienta de accesibilidad Talkback reproduciendo la navegación en los dos modos disponibles. Inicialmente gracias a la exploración táctil, evidenciamos que el atributo contentDescription de las imágenes reproducía el mismo contenido audible que el título de los álbumes y de los artistas, lo cual claramente no es muy amigable con un usuario que use este tipo de navegación, por lo tanto, se modificaron los contentDescription para que la navegación y la reproducción del texto tuviera mayor coherencia. Se usó el método de navegación lineal para comprobar los cambios realizados.
+
+1. Navegación por exploración táctil (antes)
+
+https://user-images.githubusercontent.com/60992168/205209733-2fa6ca42-4004-4b85-b78c-ff58c226df5c.mp4
+
+2. Navegación lineal (después)
+
+https://user-images.githubusercontent.com/60992168/205209372-ab2715e8-a0fd-48d0-a4b0-490bfa55f338.mp4
+
+
