@@ -13,19 +13,19 @@ Sprint 3
 ## Arquitectura del sistema
 
 ### Diagrama de clases
-![ClassDiagram](https://user-images.githubusercontent.com/60992168/202925734-61d8e5f4-5a10-4352-bc06-8297e5ba4331.jpg)
+![ClassDiagram](https://user-images.githubusercontent.com/60992168/205462338-70e8138a-4a3c-4441-97be-b7f814b67c0c.jpg)
 
 ### Diagrama de componentes
-![ComponentsDiagram](https://user-images.githubusercontent.com/60992168/202925742-25798479-10c2-435c-b702-05bef5c4ea8d.jpg)
+![ComponentsDiagram](https://user-images.githubusercontent.com/60992168/205462340-75cae2ce-7306-4d4a-8f97-4e12d70bf716.jpg)
 
 ### Diagrama de paquetes
-![PackagesDiagram](https://user-images.githubusercontent.com/60992168/202925746-b1413482-193c-43b9-9232-d280489cfa03.jpg)
+![PackagesDiagram](https://user-images.githubusercontent.com/60992168/205462346-ae35d2bd-bc27-40f3-a9ed-76756b134c1f.jpg)
 
 ### Diagrama de despliegue
-![DeploymentDiagram](https://user-images.githubusercontent.com/60992168/202925760-a7ada468-b2bd-428c-8bf0-8d0cf943002c.jpg)
+![DeploymentDiagram](https://user-images.githubusercontent.com/60992168/205462349-a822f5f1-5dc8-44e7-afd0-63deec01bf5c.jpg)
 
 ### Diagrama de contexto
-![ContextDiagram](https://user-images.githubusercontent.com/60992168/202925765-c490cd77-8153-48fa-b904-415aea825381.jpg)
+![ContextDiagram](https://user-images.githubusercontent.com/60992168/205462354-99ea650d-3e4b-4fc0-822f-03db59b18d94.jpg)
 
 ## Estrategia de pruebas
 
