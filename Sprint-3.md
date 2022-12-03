@@ -260,12 +260,40 @@ Se realizó un análisis de cada una de las interfaces de navegación provistas 
 * La interfaz que muestra el detalle del artista presenta el mismo inconveniente de insuficiencia de contraste:
 <img src="https://user-images.githubusercontent.com/60992168/205201723-a62bb5f2-c998-4a9a-a73d-2d577f1fa758.png" width="250px" />
 
+Múltiples hallazgos fueron identificados en la HU09 relacionada con la funcionalidad de comentar álbumes existentes.
+
+* Vista general del fragmento comentarios
+<img src="https://user-images.githubusercontent.com/60992168/205452443-078270b1-7d2f-4c33-b964-a297448d14ee.png" width="250px" />
+
+* Label del usuario (Contraste)
+<img src="https://user-images.githubusercontent.com/60992168/205452492-3648b577-3d9d-4d66-b569-59455c88ce22.png" width="250px" />
+
+* Lista desplegable (Tamaño de los elementos)
+<img src="https://user-images.githubusercontent.com/60992168/205452510-19fdb72d-1000-4f30-b81e-ca21a5c1c87c.png" width="250px" />
+
+* Label del rating (Contraste)
+<img src="https://user-images.githubusercontent.com/60992168/205452556-845547e0-3738-4ee0-853a-34114064d88a.png" width="250px" />
+
+* Valores del rating (Contraste)
+<img src="https://user-images.githubusercontent.com/60992168/205452574-1ecdf6c6-331d-45f0-a08c-639115a5311a.png" width="250px" />
+
+* Botón principal (Contraste)
+<img src="https://user-images.githubusercontent.com/60992168/205452592-f72efc7e-ad1c-47b9-9731-1e8842b21d51.png" width="250px" />
+
+* Caja de ingreso de texto de revisión (Label)
+<img src="https://user-images.githubusercontent.com/60992168/205452623-14d3825f-83d1-4771-80e1-78b5e6a11400.png" width="250px" />
+
 #### Soluciones
 
 Dado que los hallazgos están relacionados con el contraste entre elementos, se realiza el cambio de colores con menor luminosidad, a fin de aumentar el contraste como se evidencia a continuación, en donde se usa el color #707070 en reemplazo del #868585 de los textos y el #A9A9AC del placeholder de imagen no obtenida, permitiendo elevar el contrast ratio a 4.95:1
 
 <img src="https://user-images.githubusercontent.com/60992168/205202109-bfd2500d-af6e-4516-9d31-bab936f75d55.png" />
 <img src="https://user-images.githubusercontent.com/60992168/205202235-13fd9c96-c0cc-415b-a363-9c3171556e9e.png" />
+
+Para los hallazgos de la HU09, el resultado final tras solucionar los aspectos mencionados previamente; se muestra en la siguiente imagen:
+
+<img src="https://user-images.githubusercontent.com/60992168/205452662-91f1b1e0-4ea4-4789-bcc1-03a79d2fc473.png" width="250px" />
+
 
 #### Evidencia (Videos)
 
