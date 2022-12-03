@@ -238,34 +238,34 @@ https://user-images.githubusercontent.com/60992168/202913314-b8d043c7-1e0d-44d4-
 
 Se instaló un emulador de Android dispositivo Pixel 4 con API 24 que incluía por defecto la aplicación PlayStore, lo cuál posibilitó descargar e instalar la aplicación Accesibility Scanner de Google LLC, tal cómo se muestra en la imagen a continuación:
 
-![image](https://user-images.githubusercontent.com/60992168/205200198-c5b3d57c-1979-4519-b937-3fe9cf304293.png)
+<img src="https://user-images.githubusercontent.com/60992168/205200198-c5b3d57c-1979-4519-b937-3fe9cf304293.png" width="250px" />
 
 Se realizó un análisis de cada una de las interfaces de navegación provistas por la aplicación, con los siguientes hallazgos:
 
 * En la vista principal de la aplicación (Listado de Álbumes) se evidenciaron varias inconsistencias relacionadas con el contraste entre el fondo de los album-items y el texto gris usado para el nombre del artista y el año de lanzamiento del álbum. El color gris usado para estos textos es #868585 con un fondo #FFFFFF, que proveen un contraste de 3.67:1 como se muestra en la última imagen.
 
-![image](https://user-images.githubusercontent.com/60992168/205200482-fb527191-37de-4b8d-a0cb-4f709936fc1a.png)
-![image](https://user-images.githubusercontent.com/60992168/205200944-84d57492-cbce-44f8-8b24-13d02196f43e.png)
-![image](https://user-images.githubusercontent.com/60992168/205201589-f25bca28-946c-4589-8e3f-f585ee0b2d1c.png)
+<img src="https://user-images.githubusercontent.com/60992168/205200482-fb527191-37de-4b8d-a0cb-4f709936fc1a.png" width="250px" />
+<img src="https://user-images.githubusercontent.com/60992168/205200944-84d57492-cbce-44f8-8b24-13d02196f43e.png" width="250px" />
+<img src="https://user-images.githubusercontent.com/60992168/205201589-f25bca28-946c-4589-8e3f-f585ee0b2d1c.png" />
 
 * Nuevamente en la vista principal (Listado Álbumes) el contraste de la imagen por defecto (placeholder) para cuando la imagen del álbum no puede ser descargada; es insuficiente, el color gris usado es #A9A9AC y el de fondo es #FFFFFF, que proveen un contraste de 2.34:1 como se evidencia en la última imagen.
 
-![image](https://user-images.githubusercontent.com/60992168/205200699-83f9cc3e-9e1d-4b28-a446-7934f3f1f085.png)
-![image](https://user-images.githubusercontent.com/60992168/205201172-919457b2-4abe-4bc1-864b-fac257ae957b.png)
-![image](https://user-images.githubusercontent.com/60992168/205201312-829e7cae-a3b7-4efc-baca-62a4b5b7cc92.png)
+<img src="https://user-images.githubusercontent.com/60992168/205200699-83f9cc3e-9e1d-4b28-a446-7934f3f1f085.png" width="250px" />
+<img src="https://user-images.githubusercontent.com/60992168/205201172-919457b2-4abe-4bc1-864b-fac257ae957b.png" />
+<img src="https://user-images.githubusercontent.com/60992168/205201312-829e7cae-a3b7-4efc-baca-62a4b5b7cc92.png" />
 
 * Las interfaces de detalle del álbum, lista de coleccionistas y detalle de coleccionista no presentan sugerencias de accesibilidad.
-![image](https://user-images.githubusercontent.com/60992168/205201120-d981b6f4-e434-4d42-bb23-1413a6a6c481.png)
+<img src="https://user-images.githubusercontent.com/60992168/205201120-d981b6f4-e434-4d42-bb23-1413a6a6c481.png" width="250px" />
 
 * La interfaz que muestra el detalle del artista presenta el mismo inconveniente de insuficiencia de contraste:
-![image](https://user-images.githubusercontent.com/60992168/205201723-a62bb5f2-c998-4a9a-a73d-2d577f1fa758.png)
+<img src="https://user-images.githubusercontent.com/60992168/205201723-a62bb5f2-c998-4a9a-a73d-2d577f1fa758.png" width="250px" />
 
 #### Soluciones
 
 Dado que los hallazgos están relacionados con el contraste entre elementos, se realiza el cambio de colores con menor luminosidad, a fin de aumentar el contraste como se evidencia a continuación, en donde se usa el color #707070 en reemplazo del #868585 de los textos y el #A9A9AC del placeholder de imagen no obtenida, permitiendo elevar el contrast ratio a 4.95:1
 
-![image](https://user-images.githubusercontent.com/60992168/205202109-bfd2500d-af6e-4516-9d31-bab936f75d55.png)
-![image](https://user-images.githubusercontent.com/60992168/205202235-13fd9c96-c0cc-415b-a363-9c3171556e9e.png)
+<img src="https://user-images.githubusercontent.com/60992168/205202109-bfd2500d-af6e-4516-9d31-bab936f75d55.png" />
+<img src="https://user-images.githubusercontent.com/60992168/205202235-13fd9c96-c0cc-415b-a363-9c3171556e9e.png" />
 
 #### Evidencia (Videos)
 
@@ -292,4 +292,4 @@ https://user-images.githubusercontent.com/60992168/205209372-ab2715e8-a0fd-48d0-
 ### Android Studio Lint
 No fueron evidenciados nuevos problemas de accesibilidad, estos se habían corregido producto de las micro-optimizaciones ejecutadas en el Sprint 2. Se adjunta evidencia.
 
-![image](https://user-images.githubusercontent.com/60992168/205210218-1b44a7cf-425b-4af1-93b2-438532ae6b6d.png)
+<img src="https://user-images.githubusercontent.com/60992168/205210218-1b44a7cf-425b-4af1-93b2-438532ae6b6d.png" />
