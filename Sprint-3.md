@@ -31,64 +31,42 @@ Sprint 3
 
 Se adjunta documento en PDF de la estrategia de pruebas:
 
-
-
 ## Micro-optimizations
-A total of 44 warnings, 29 weak warnings, 10 infos, and 2 typos were fixed, a step-by-step of the micro-optimizations can be found in this section.
+Un total de 50 advertencias y 1 advertencia débil fueron solucionadas. Se evidencia el uso de LINT antes y después de las correcciones en las siguientes imágenes
 
-### General overview
-#### LINT before Micro-optimizations
-![Screenshot from 2022-11-20 16-23-52](https://user-images.githubusercontent.com/60992168/202927199-d7bc32cd-ecda-4704-bf5f-116dd3717000.png)
+### LINT antes de Micro-optimizaciones
+![image](https://user-images.githubusercontent.com/60992168/205454696-4a45051a-6c1a-4d3a-9631-b842b4ce9fe5.png)
 
-#### LINT after Micro-optimizations
-![Screenshot from 2022-11-20 16-29-03](https://user-images.githubusercontent.com/60992168/202927256-9aefd4df-086d-44d7-9451-f13ab9e3f3b5.png)
+### LINT después de Micro-optimizaciones
+![image](https://user-images.githubusercontent.com/60992168/205454771-0e310616-f121-4e1f-89db-4ce2e55238c7.png)
 
 En relación con la optimización faltante que arrojó la Inspección de código de Android Studio, y que esta relacionada con mejorar la performance de la aplicación realizando mejoras en el código, se trató de solucionar dicha advertencia, implementando un tema base para la aplicación, pero los componentes **Material Card View** tomaron el color de dicho tema, aún así cambiando las propiedad _app:cardBackgroundColor_, que según documentación, es el parámetro que edita el color de un componente Material Card View en particular.
 Esto se puede demostrar en la siguiente imagen:
 ![Screenshot 2022-11-20 at 20 33 29](https://user-images.githubusercontent.com/98992754/202933257-f0ba2c63-5d74-4fef-971c-417d10b1a4f5.png)
 
 
-### Micro-optimizations detail
+## Detalle de las micro-optimizaciones
 
-#### Update Gradle outdated dependencies
-![Screenshot from 2022-11-20 16-34-30](https://user-images.githubusercontent.com/60992168/202927345-e0378816-b323-4392-840c-0f1709bd7d02.png)
+### Extraer las cadenas de caracteres fijas
+![image](https://user-images.githubusercontent.com/60992168/205454905-dd072839-a901-48ed-a160-7859c489c8b6.png)
+![image](https://user-images.githubusercontent.com/60992168/205454949-be729bf2-7451-4f31-bbf4-8089c49e268a.png)
 
-#### Extract hardcoded strings
-![Screenshot from 2022-11-20 16-35-22](https://user-images.githubusercontent.com/60992168/202927374-87873aeb-6d55-4034-b2ba-450c2d2ebca3.png)
-![Screenshot from 2022-11-20 16-36-12](https://user-images.githubusercontent.com/60992168/202927403-2b1efb16-20f0-42bc-904c-645aeaae3189.png)
-![Screenshot from 2022-11-20 16-36-03](https://user-images.githubusercontent.com/60992168/202927407-2c3e88c3-0c54-4758-b689-55644a7e4ae6.png)
-![Screenshot from 2022-11-20 16-35-59](https://user-images.githubusercontent.com/60992168/202927409-5e9a484d-b0ca-4fe4-8dee-d399cc7eaba8.png)
-![Screenshot from 2022-11-20 16-35-55](https://user-images.githubusercontent.com/60992168/202927411-4539cbd6-edb8-49ab-a763-222c74071331.png)
+#### Optimización de importaciones y eliminación de recursos innecesarios
+![image](https://user-images.githubusercontent.com/60992168/205454977-daf54d96-cd4b-4692-8f3a-d25f80ccaa85.png)
+![image](https://user-images.githubusercontent.com/60992168/205455003-e52c5426-d44a-406f-a3f6-c3e3c659936c.png)
+![image](https://user-images.githubusercontent.com/60992168/205455009-0d9b57e4-4fb8-475c-b53d-0e2ca4f43e49.png)
 
-#### Remove unused resources
-![Screenshot from 2022-11-20 16-37-12](https://user-images.githubusercontent.com/60992168/202927446-29991f97-95d1-4a37-82cc-ca4fdf55f093.png)
-![Screenshot from 2022-11-20 16-37-10](https://user-images.githubusercontent.com/60992168/202927448-cfa842ae-03e5-48cf-9d01-118e86025e2a.png)
-![Screenshot from 2022-11-20 16-37-08](https://user-images.githubusercontent.com/60992168/202927449-352296bb-1932-4ea1-a745-a6a4beb482b8.png)
-![Screenshot from 2022-11-20 16-37-05](https://user-images.githubusercontent.com/60992168/202927450-d04838d9-5d6e-48e2-b1cb-bad9c6cc8930.png)
-![Screenshot from 2022-11-20 16-37-02](https://user-images.githubusercontent.com/60992168/202927451-8d52117c-fc5d-468e-9065-02ae396ca89c.png)
+#### Remover los tipos explícitos no necesarios
+![image](https://user-images.githubusercontent.com/60992168/205455035-802a26ba-3bea-4096-9f07-5f08f53fb932.png)
 
-#### Remove unused explicit types
-![Screenshot from 2022-11-20 16-44-45](https://user-images.githubusercontent.com/60992168/202927793-83ad37b6-8cba-42e6-aff3-75da93da2320.png)
-![Screenshot from 2022-11-20 16-44-53](https://user-images.githubusercontent.com/60992168/202927809-78484f65-4ffa-44ea-94fe-36eaea46062a.png)
+#### Hacer privados los atributos internos de clases
+![image](https://user-images.githubusercontent.com/60992168/205455062-0d2595a8-d356-439d-acc5-d559ea763273.png)
 
-#### Make private internal class variables
-![Screenshot from 2022-11-20 16-46-08](https://user-images.githubusercontent.com/60992168/202927845-86e03837-6fdb-452f-8eb2-66d4399dbe3c.png)
+#### Remover los punto y coma redundantes
+![image](https://user-images.githubusercontent.com/60992168/205455081-c5d14e25-8e33-4f7f-a3b2-eb21338e7d49.png)
 
-#### Remove redundant semicolons
-![Screenshot from 2022-11-20 16-46-57](https://user-images.githubusercontent.com/60992168/202927872-aa16350a-7c42-4a47-b203-003cef6e0c62.png)
-
-#### Avoid get method usage, replaced by iterators
-![Screenshot from 2022-11-20 16-47-33](https://user-images.githubusercontent.com/60992168/202927903-471e5629-c5d4-4fcc-8a8f-d355e596d9f8.png)
-
-#### Remove unneeded methods
-![Screenshot from 2022-11-20 16-48-14](https://user-images.githubusercontent.com/60992168/202927954-b136ea44-08d2-4933-82ca-02d3fc3c8e39.png)
-
-#### Modify network processing loops, avoiding creation of temporal objects
-![Screenshot from 2022-11-20 16-49-14](https://user-images.githubusercontent.com/60992168/202928005-8fa5bc96-d507-435c-b980-21b0ddc92e89.png)
-
-#### Remove notifyDataSetChanged() unneeded method
-![Screenshot from 2022-11-20 16-50-26](https://user-images.githubusercontent.com/60992168/202928066-0be64ff1-db54-4e26-b2ba-b191db78b5d2.png)
-![Screenshot from 2022-11-20 16-51-20](https://user-images.githubusercontent.com/60992168/202928093-2e530c49-1518-4d60-a804-3411879c324d.png)
+#### Remover métodos innecesarios
+![image](https://user-images.githubusercontent.com/60992168/205455103-2a483a80-f8c8-4969-94b6-d585522d44a7.png)
 
 ## Profiler
 
