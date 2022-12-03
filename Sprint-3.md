@@ -221,30 +221,71 @@ Un total de 3 dispositivos fueron probados en Firebase, tal cómo se muestra a c
 #### Videos
 
 * Robo test, Pixel, API Level 25
+
+https://user-images.githubusercontent.com/60992168/205453893-af345768-94ba-41ab-a007-66271f8ee68b.mp4
+
 * COR-L29, API Level 27
+
+https://user-images.githubusercontent.com/60992168/205453981-dbb79a0a-6df8-4426-b83d-e69a905796a5.mp4
+
 * Pixel 5, API Level 30
 
-#### Screenshots
-![tab-screenshots](https://user-images.githubusercontent.com/60992168/202913344-84b3b533-9198-45c7-a70a-e28bcc71a156.png)
+https://user-images.githubusercontent.com/60992168/205453918-8379a776-af56-4ce9-9ee0-aaf01e338b7a.mp4
+
+### Robo test, Pixel, API Level 25
 
 #### Robo tab
-![tab-robo](https://user-images.githubusercontent.com/60992168/202913360-b894d0a9-967a-437c-938e-7d5ffcfa635a.png)
+![image](https://user-images.githubusercontent.com/60992168/205454023-56f08aa5-b465-4176-83fb-abc96f46703b.png)
 
-#### Artifacts Output Sitemap
-![artifacts_output_sitemap](https://user-images.githubusercontent.com/60992168/202913384-acdbec4b-9fbe-4422-8d61-5bd2c12b00c7.png)
+#### Screenshots tab
+![image](https://user-images.githubusercontent.com/60992168/205454045-2862f590-6ded-408e-9c46-dcd037fcda4d.png)
+
+#### Videos tab
+![image](https://user-images.githubusercontent.com/60992168/205454060-9b136327-13f5-4ae3-9e4a-2f7d2cbf6c79.png)
 
 #### Performance tab
-![tab-performance-1](https://user-images.githubusercontent.com/60992168/202913397-03cdb4e3-4762-4ef9-8794-2d1b13cf189e.png)
-![tab-performance-2](https://user-images.githubusercontent.com/60992168/202913404-6713c0ce-7aed-4cea-a118-73147efe0301.png)
-
-#### Logs tab
-![tab-log](https://user-images.githubusercontent.com/60992168/202913410-5a1ede11-062c-41e3-8ba7-7144922a679b.png)
-[tab-log.txt](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10050152/tab-log.txt)
+![image](https://user-images.githubusercontent.com/60992168/205454075-a45a859c-77b8-4cf0-ba4d-0958e5be0917.png)
+![image](https://user-images.githubusercontent.com/60992168/205454089-d89a170c-7c4e-4fde-bbd3-7fdc9688cc29.png)
 
 #### Accesibility tab
-![tab-accesibility-1](https://user-images.githubusercontent.com/60992168/202913426-f817c4c1-127e-44b2-a963-b9e32d32c359.png)
-![tab-accesibility-2](https://user-images.githubusercontent.com/60992168/202913430-08088828-b7d1-44d1-a6f1-1c022061b02b.png)
-![tab-accesibility-3](https://user-images.githubusercontent.com/60992168/202913435-b649ceb4-baeb-44ca-8b15-6abb5ca8f1cc.png)
+![image](https://user-images.githubusercontent.com/60992168/205454119-9d6f793d-c038-4076-a7d4-c058555c12a6.png)
+
+### COR-L29, API Level 27
+
+#### Robo tab
+![image](https://user-images.githubusercontent.com/60992168/205454188-7077276d-c0e2-491b-84a9-04eaeacbdcdd.png)
+
+#### Screenshots tab
+![image](https://user-images.githubusercontent.com/60992168/205454202-300960ae-4764-405c-b57b-9a9ca23b861d.png)
+
+#### Videos tab
+![image](https://user-images.githubusercontent.com/60992168/205454211-9ea92095-e5f2-4494-bfa4-9a5e8af82856.png)
+
+#### Performance tab
+![image](https://user-images.githubusercontent.com/60992168/205454223-fdaa78cf-24d4-4bbc-bf60-0f1bb25e040c.png)
+![image](https://user-images.githubusercontent.com/60992168/205454233-5d8a66a0-2d88-4dc3-ba5a-aff0c2d2bd89.png)
+
+#### Accesibility tab
+![image](https://user-images.githubusercontent.com/60992168/205454247-17802d1f-9b67-43a5-a861-306f32237c4a.png)
+
+
+### Pixel 5, API Level 30
+
+#### Robo tab
+![image](https://user-images.githubusercontent.com/60992168/205454284-e5eb9b3b-a9dc-43cc-a6ec-19e40d380194.png)
+
+#### Screenshots tab
+![image](https://user-images.githubusercontent.com/60992168/205454289-6d563231-f61b-46f6-9eb0-615bf9270939.png)
+
+#### Videos tab
+![image](https://user-images.githubusercontent.com/60992168/205454296-4a1ee1cb-e44b-48c9-baed-13b46a73f104.png)
+
+#### Performance tab
+![image](https://user-images.githubusercontent.com/60992168/205454302-cee3b149-5451-49ea-b478-d6cee922e39c.png)
+![image](https://user-images.githubusercontent.com/60992168/205454312-20a10c1e-db8e-4ada-8a40-c0d1595d0e22.png)
+
+#### Accesibility tab
+![image](https://user-images.githubusercontent.com/60992168/205454354-3c8fe786-b978-4e84-8605-7075c6b4ceaa.png)
 
 ## Análisis de Accesibilidad
 
