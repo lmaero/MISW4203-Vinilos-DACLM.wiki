@@ -44,7 +44,6 @@ En relación con la optimización faltante que arrojó la Inspección de código
 Esto se puede demostrar en la siguiente imagen:
 ![Screenshot 2022-11-20 at 20 33 29](https://user-images.githubusercontent.com/98992754/202933257-f0ba2c63-5d74-4fef-971c-417d10b1a4f5.png)
 
-
 ## Detalle de las micro-optimizaciones
 
 ### Extraer las cadenas de caracteres fijas
@@ -75,34 +74,28 @@ Una vez ejecutadas las micro-optimizaciones detectadas por el LINT de Android St
 
 |Recurso|Antes|Después|
 |--|--|--|
-|CPU (pico máximo)|64%|46%|
-|Número de hilos|47|50|
-|RAM|114.5 MB|119.5 MB|
+|CPU (pico máximo aplicación)|13%|9%|
+|Número de hilos|31|44|
+|RAM (total en ejecución)|126 MB|119.9 MB|
 |Energía|Estable|Estable|
 
 Como se evidencia en la tabla comparativa, el mayor beneficio de las micro-optimizaciones es la disminución de la carga de trabajo del CPU, lo que podría derivar en un menor consumo de energía, sin embargo, no es fácilmente apreciable en los análisis realizados.
 
-En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 4.3%. Adicionalmente para evitar Application Not Responding (ANR) errors, usamos corutinas en las llamadas a la API REST. Para optimización de uso de memoria se refactorizaron los ciclos encargados de iterar sobre el objeto respuesta de la API, optimizando la variable iteradora, creando una sola instancia del objeto y alterando su valor en cada iteración.
+En cuanto al consumo de memoria, se visualiza prácticamente estable con una variación de apenas el 5.0%.  Se usaron las mismas optimizaciones del Sprint 2.
 
-En las gráficas comparativas también se puede apreciar que **después de haber utilizado las corutinas para mejorar el performance** en el dispositivo (como principal objetivo es eliminar los posibles ANR), el **número de hilos incremento de 51 a 56 en el dispositivo Motororola G9 Power** y de igual forma en el dispositivo **Samgung Galaxy Note 10 pasando de 64 hilos a 71 hilos**, y en relación con el dispositivo **Samnsung SM-A305G, el número de hilos incremento de 57 a 62**, mejorando de esta forma el performance en el CPU de los dispositivos.
+### Antes de Micro-optimizaciones
+#### Video
 
-### Before Micro-optimizations
-#### Video - Overview
-
-https://user-images.githubusercontent.com/60992168/202914622-5898459d-45a1-4244-b9ff-3aeb310deb12.mp4
-
-#### Video - Details
-
-https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-a29f-bec0eb6ce154.mp4
+https://user-images.githubusercontent.com/60992168/205456131-49a07d36-bab2-4808-ae85-2d2a6d68e0fe.mp4
 
 #### CPU
-![profiler-without-micro-optimizations-detail-CPU](https://user-images.githubusercontent.com/60992168/202915669-0b076972-5205-4fd0-b950-d6a69fcc5be1.png)
+![Screenshot from 2022-12-03 13-11-44](https://user-images.githubusercontent.com/60992168/205456146-e6889db8-4108-4303-b0a9-d24368ead649.png)
 
 #### RAM
-![profiler-without-micro-optimizations-RAM](https://user-images.githubusercontent.com/60992168/202915674-ece836aa-5a92-4e2e-b47b-d574804bda90.png)
+![Screenshot from 2022-12-03 13-12-02](https://user-images.githubusercontent.com/60992168/205456147-ecf3bc2f-5ba5-4456-9796-fc44dac98b02.png)
 
 #### Energy
-![profiler-without-micro-optimizations-ENERGY](https://user-images.githubusercontent.com/60992168/202915685-e0543cb2-d675-4e6b-9274-2887928e2c74.png)
+![Screenshot from 2022-12-03 13-12-34](https://user-images.githubusercontent.com/60992168/205456153-68585072-c4a7-4be6-a194-9f1475481200.png)
 
 #### CPU (Dispositivo físico Motorola G9 Power)
 ![20221120_CPU_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929882-0783e0a2-ae04-4662-b150-ae113daaf6a0.png)
@@ -131,23 +124,19 @@ https://user-images.githubusercontent.com/60992168/202915616-74271fa7-993f-484e-
 #### Energy (Dispositivo físico Samsung SM-A305G)
 ![Screenshot 2022-11-20 at 20 14 41](https://user-images.githubusercontent.com/98992754/202931806-fa4783fa-f781-4cd2-8126-88b6b67d0be6.png)
 
-### After Micro-optimizations
-#### Video - Overview
+### Después de Micro-optimizaciones
+#### Video
 
-https://user-images.githubusercontent.com/60992168/202914633-1717102e-62dd-497f-87a2-f0e7d53fe760.mp4
-
-#### Video - Details
-
-https://user-images.githubusercontent.com/60992168/202915703-be2c23e7-db33-4f5d-a55e-13e02420ad0a.mp4
+https://user-images.githubusercontent.com/60992168/205456194-d030c645-54ae-4bcd-9779-c23d83688f07.mp4
 
 #### CPU
-![profiler-with-micro-optimizations-detail-CPU](https://user-images.githubusercontent.com/60992168/202915722-5620f38d-7f7b-4bf4-bd50-e6cb36f2fd2c.png)
+![Screenshot from 2022-12-03 13-19-25](https://user-images.githubusercontent.com/60992168/205456214-a5ce13ac-6b77-457d-a577-edac874548df.png)
 
 #### RAM
-![profiler-with-micro-optimizations-RAM](https://user-images.githubusercontent.com/60992168/202915736-eab13f3b-da60-4003-982a-a896b14f78c7.png)
+![Screenshot from 2022-12-03 13-19-49](https://user-images.githubusercontent.com/60992168/205456215-9ee511ec-8e7d-47db-a1ad-b6eaccb1d412.png)
 
 #### ENERGY
-![profiler-with-micro-optimizations-ENERGY.png](https://user-images.githubusercontent.com/60992168/202915743-7853f771-2d8f-4e91-a015-41e2098ad868.png)
+![Screenshot from 2022-12-03 13-19-57](https://user-images.githubusercontent.com/60992168/205456218-700be51b-65b5-4f02-9d7e-8b4b4c401add.png)
 
 #### CPU (Dispositivo físico Motorola G9 Power)
 ![20221120_CPU_Moto_After](https://user-images.githubusercontent.com/98667174/202930162-f12633c2-57e6-481b-bcb9-55cb76faa91c.png)
