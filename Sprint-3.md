@@ -202,11 +202,27 @@ https://user-images.githubusercontent.com/60992168/202915703-be2c23e7-db33-4f5d-
 
 ### Firebase TestLab
 
-#### Video
+Un total de 3 dispositivos fueron probados en Firebase, tal cómo se muestra a continuación:
 
-https://user-images.githubusercontent.com/60992168/202913314-b8d043c7-1e0d-44d4-be17-d304cd5432ff.mp4
+![image](https://user-images.githubusercontent.com/60992168/205453611-ed846eff-33db-4ffb-91a9-78dd71100436.png)
 
-![tab-videos](https://user-images.githubusercontent.com/60992168/202913328-f5d3493c-41b5-43ab-8d5a-a1305a76e965.png)
+* Pixel, API Level 25
+
+![image](https://user-images.githubusercontent.com/60992168/205453716-77c950f1-43a8-4080-aa29-7c569caf84c0.png)
+
+* COR-L29, API Level 27
+
+![image](https://user-images.githubusercontent.com/60992168/205453744-44e07ba7-9a81-40d9-8031-5fe24778ffd3.png)
+
+* Pixel 5, API Level 30
+
+![image](https://user-images.githubusercontent.com/60992168/205453755-c350a6df-bd23-4861-a167-c0bf981cdad5.png)
+
+#### Videos
+
+* Robo test, Pixel, API Level 25
+* COR-L29, API Level 27
+* Pixel 5, API Level 30
 
 #### Screenshots
 ![tab-screenshots](https://user-images.githubusercontent.com/60992168/202913344-84b3b533-9198-45c7-a70a-e28bcc71a156.png)
