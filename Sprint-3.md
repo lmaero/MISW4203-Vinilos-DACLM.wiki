@@ -31,6 +31,8 @@ Sprint 3
 
 Se adjunta documento en PDF de la estrategia de pruebas:
 
+[EstrategiaPruebas S3.pdf](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10149680/EstrategiaPruebas.S3.pdf)
+
 ## Micro-optimizations
 Un total de 50 advertencias y 1 advertencia débil fueron solucionadas. Se evidencia el uso de LINT antes y después de las correcciones en las siguientes imágenes
 
