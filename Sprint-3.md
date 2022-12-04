@@ -347,3 +347,29 @@ https://user-images.githubusercontent.com/60992168/205209372-ab2715e8-a0fd-48d0-
 No fueron evidenciados nuevos problemas de accesibilidad, estos se habían corregido producto de las micro-optimizaciones ejecutadas en el Sprint 2. Se adjunta evidencia.
 
 <img src="https://user-images.githubusercontent.com/60992168/205210218-1b44a7cf-425b-4af1-93b2-438532ae6b6d.png" />
+
+### Retrospectiva Sprint 3
+
+![Screen Shot 2022-11-27 at 20 52 34](https://user-images.githubusercontent.com/98667174/204181366-69401190-1782-4a3e-9357-44be2804ae86.png)
+
+### Estimación de HU's y velocidad de iteración
+
+Con base en las reuniones de equipo para la estimación de las historias de usuario asociadas al sprint 2, llegamos a la siguiente asignación de puntos de historia (Cabe destacar que para la estimación y asignación de puntos, utilizamos la sucesión de Fibonacci).
+
+* HU07 - Crear un álbum  8 Puntos
+* HU09 - Comentar un álbum 13 Puntos
+
+
+En el siguiente archivo se encuentra el cálculo de la velocidad de equipo para esta iteración: 
+[Velocidad.equipo.iteracion.3.xlsx](https://github.com/lmaero/MISW4203-Vinilos-DACLM/files/10149725/Velocidad.equipo.iteracion.3.xlsx)
+
+
+### Reflexión de la velocidad
+
+A continuación se presenta la gráfica de velocidad de estimación de las HU correspondientes a la iteración 3, donde se contraste la ejecución estimada y la ejecución real en el transcurso de las dos semanas:
+<img width="362" alt="Gráfica" src="https://user-images.githubusercontent.com/26640034/205521891-393c59c5-f4c6-4705-850e-4dc57b0f44c5.png">
+<img width="275" alt="Tabla" src="https://user-images.githubusercontent.com/26640034/205521892-5f55960b-838a-4d68-865d-23f9c4cc99c7.png">
+
+
+Por último, se puede apreciar en la tabla de datos que los tiempos estimados fueron certeros y acordes con los trabajado. Es importante mencionar que según lo mostrado en la retrospectivas, algunas actividades se finalizaron en el último lapso de la iteración, pero se terminaron las HU en los tiempos establecidos. En el burndown chart se muestra la distribución real del tiempo de ejecución para cada día versus lo estimado. 
+
