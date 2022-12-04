@@ -350,7 +350,8 @@ No fueron evidenciados nuevos problemas de accesibilidad, estos se habían corre
 
 ### Retrospectiva Sprint 3
 
-![Screen Shot 2022-11-27 at 20 52 34](https://user-images.githubusercontent.com/98667174/204181366-69401190-1782-4a3e-9357-44be2804ae86.png)
+<img width="877" alt="Retrospectiva S3" src="https://user-images.githubusercontent.com/26640034/205522257-3154f7fc-2c8b-41a7-af5f-70e77e3b6248.png">
+
 
 ### Estimación de HU's y velocidad de iteración
 
