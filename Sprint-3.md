@@ -367,7 +367,8 @@ En el siguiente archivo se encuentra el cálculo de la velocidad de equipo para 
 ### Reflexión de la velocidad
 
 A continuación se presenta la gráfica de velocidad de estimación de las HU correspondientes a la iteración 3, donde se contraste la ejecución estimada y la ejecución real en el transcurso de las dos semanas:
-<img width="362" alt="Gráfica" src="https://user-images.githubusercontent.com/26640034/205521891-393c59c5-f4c6-4705-850e-4dc57b0f44c5.png">
+
+<img width="363" alt="Gráfica" src="https://user-images.githubusercontent.com/26640034/205522065-c755c988-95d1-4abc-9f71-095278cbcd82.png">
 <img width="275" alt="Tabla" src="https://user-images.githubusercontent.com/26640034/205521892-5f55960b-838a-4d68-865d-23f9c4cc99c7.png">
 
 
