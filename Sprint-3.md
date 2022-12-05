@@ -128,13 +128,16 @@ https://user-images.githubusercontent.com/60992168/205456131-49a07d36-bab2-4808-
 
 
 #### CPU (Dispositivo físico Samsung SM-A305G)
-![Screenshot 2022-11-20 at 20 13 50](https://user-images.githubusercontent.com/98992754/202931799-031d77d3-4087-4581-b714-5ddff3459d7e.png)
+<img width="918" alt="Screenshot 2022-12-04 at 22 46 59" src="https://user-images.githubusercontent.com/98992754/205538319-90e584bb-7288-4bd3-a65a-a034cecc508a.png">
+
 
 #### RAM (Dispositivo físico Samsung SM-A305G)
-![Screenshot 2022-11-20 at 20 14 18](https://user-images.githubusercontent.com/98992754/202931803-1d3ae7c7-2a0f-40af-82e0-91fc2cbae039.png)
+<img width="783" alt="Screenshot 2022-12-04 at 22 47 17" src="https://user-images.githubusercontent.com/98992754/205538332-092528cc-80c5-4283-a615-7e447538a4e5.png">
+
 
 #### Energy (Dispositivo físico Samsung SM-A305G)
-![Screenshot 2022-11-20 at 20 14 41](https://user-images.githubusercontent.com/98992754/202931806-fa4783fa-f781-4cd2-8126-88b6b67d0be6.png)
+<img width="1200" alt="Screenshot 2022-12-04 at 22 47 29" src="https://user-images.githubusercontent.com/98992754/205538351-810e42f6-fd56-4983-8bdb-7e4bc8a68de0.png">
+
 
 ### Después de Micro-optimizaciones
 #### Video
@@ -170,10 +173,12 @@ https://user-images.githubusercontent.com/60992168/205456194-d030c645-54ae-4bcd-
 
 
 #### CPU (Dispositivo físico Samsung SM-A305G)
-![Screenshot 2022-11-20 at 19 48 57](https://user-images.githubusercontent.com/98992754/202930824-e06494f1-1761-45ba-bf15-5e28f4706e7f.png)
+![Screenshot 2022-12-03 at 21 59 43](https://user-images.githubusercontent.com/98992754/205538509-4ba37e00-d431-465f-b47a-3db69aacdc92.png)
+
 
 #### RAM (Dispositivo físico Samsung SM-A305G)
-![Screenshot 2022-11-20 at 19 49 15](https://user-images.githubusercontent.com/98992754/202930833-eaf3ab02-8408-48cb-a959-bcd3cfe301ed.png)
+![Screenshot 2022-12-03 at 22 00 12](https://user-images.githubusercontent.com/98992754/205538519-1ebc1233-c576-46fd-b3a4-2cd6b161b0f3.png)
+
 
 #### Energy (Dispositivo físico Samsung SM-A305G)
 ![Screenshot 2022-11-20 at 19 49 35](https://user-images.githubusercontent.com/98992754/202930841-194093d3-7fbc-4b9d-9f90-a9d8a73b6c16.png)
