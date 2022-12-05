@@ -10,6 +10,14 @@ Sprint 3
 - Viernes 25/11/2022
 ![Screenshot from 2022-11-25 19-17-40](https://user-images.githubusercontent.com/60992168/204193223-fc852043-b271-4d64-aad6-6d03c36aaf79.png)
 
+### Semana 8
+
+- Jueves 01/12/2022
+![Screenshot from 2022-12-01 22-48-29](https://user-images.githubusercontent.com/60992168/205524158-a2f72afd-8750-44d7-8db6-fd84d9bf7b44.png)
+
+- Domingo 04/12/2022
+![Screenshot from 2022-12-04 18-52-05](https://user-images.githubusercontent.com/60992168/205524162-11724b13-57d4-4115-a27b-72a7ef9fcaa0.png)
+
 ## Arquitectura del sistema
 
 ### Diagrama de clases
