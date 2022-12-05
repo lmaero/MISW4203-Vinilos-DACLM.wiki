@@ -108,22 +108,24 @@ https://user-images.githubusercontent.com/60992168/205456131-49a07d36-bab2-4808-
 ![Screenshot from 2022-12-03 13-12-34](https://user-images.githubusercontent.com/60992168/205456153-68585072-c4a7-4be6-a194-9f1475481200.png)
 
 #### CPU (Dispositivo físico Motorola G9 Power)
-![20221120_CPU_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929882-0783e0a2-ae04-4662-b150-ae113daaf6a0.png)
+![20221204_Moto_Pre_CPU](https://user-images.githubusercontent.com/98667174/205532119-a8916372-09e1-418c-93ce-a34591b11519.png)
 
 #### RAM (Dispositivo físico Motorola G9 Power)
-![20221120_RAM_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929894-4defa2db-f6b7-4ea0-b8fb-4b966bd323ef.png)
+![20221204_Pre_Moto_RAM](https://user-images.githubusercontent.com/98667174/205532134-d33944c3-1e09-4196-8c05-1ee0de95bffa.png)
 
 #### Energy (Dispositivo físico Motorola G9 Power)
-![20221120_Energy_Moto_Pre](https://user-images.githubusercontent.com/98667174/202929908-fe252c50-3b15-4c75-849a-e44345d39b22.png)
+![20221204_Pre_Moto_Energy](https://user-images.githubusercontent.com/98667174/205532148-64f717b2-7e57-47de-a6d9-05d4377640b1.png)
+
 
 #### CPU (Dispositivo físico Samsung Galaxy Note 10)
-![20221120_CPU_Samsung_Pre](https://user-images.githubusercontent.com/98667174/202929940-4e4cdae6-79f4-4331-9ec5-5d93fc0590e1.png)
+![20221204_Pre_Samsung_CPU](https://user-images.githubusercontent.com/98667174/205532178-a8c00495-d5c9-4fe7-8ed3-23b21cbbbd3c.png)
 
 #### RAM (Dispositivo físico Samsung Galaxy Note 10)
-![20221120_RAM_Samgung_Pre](https://user-images.githubusercontent.com/98667174/202929957-8d74b6cf-d4d8-41eb-95d9-3ca58d7040e6.png)
+![20221204_Pre_Samsung_RAM](https://user-images.githubusercontent.com/98667174/205532188-c774048d-725c-4227-b816-3d220c923121.png)
 
 #### Energy (Dispositivo físico Samsung Galaxy Note 10)
-![20221120_Energy_Samgung_Pre](https://user-images.githubusercontent.com/98667174/202929969-8c847d50-2067-4366-88e4-c4f9a5082c61.png)
+![20221204_Pre_Samsung_Energy](https://user-images.githubusercontent.com/98667174/205532195-28eb82bc-c814-423f-9243-75f63b2d6ace.png)
+
 
 #### CPU (Dispositivo físico Samsung SM-A305G)
 ![Screenshot 2022-11-20 at 20 13 50](https://user-images.githubusercontent.com/98992754/202931799-031d77d3-4087-4581-b714-5ddff3459d7e.png)
